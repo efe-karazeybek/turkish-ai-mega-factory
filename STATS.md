@@ -1,19 +1,19 @@
 # 🇹🇷 Türkçe Yapay Zeka Mega Eğitim Fabrikası - Canlı İstatistikler
 
-- **Son Güncelleme (UTC):** `2026-12-14 12:28:25`
-- **Toplam Doğrulanmış Benzersiz Kayıt:** `11,791`
-- **Son Döngüde Eklenen:** `+60`
+- **Son Güncelleme (UTC):** `2026-12-14 14:29:32`
+- **Toplam Doğrulanmış Benzersiz Kayıt:** `11,799`
+- **Son Döngüde Eklenen:** `+8`
 
 ## Uzmanlık Modülü Dağılımı
 | Modül | Açıklama | Toplam Kayıt | Son Döngü |
 | :--- | :--- | :---: | :---: |
-| `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **1,801** | +12 |
-| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **1,491** | +5 |
-| `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **1,436** | +10 |
-| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,235** | +8 |
+| `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **1,801** | +0 |
+| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **1,491** | +0 |
+| `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **1,436** | +0 |
+| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,235** | +0 |
 | `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **1,223** | +0 |
-| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,207** | +8 |
-| `verified_python` | Canlı unit-test onaylı Python algoritmaları | **1,128** | +6 |
-| `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **898** | +3 |
-| `deyim_ve_uslup` | Türkçe deyim, bağlam ve üslup dönüşümleri | **718** | +4 |
-| `turkish_grammar_morph` | TDK yazım, ek-kök ve anlatım bozukluğu onarımı | **654** | +4 |
+| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,215** | +8 |
+| `verified_python` | Canlı unit-test onaylı Python algoritmaları | **1,128** | +0 |
+| `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **898** | +0 |
+| `deyim_ve_uslup` | Türkçe deyim, bağlam ve üslup dönüşümleri | **718** | +0 |
+| `turkish_grammar_morph` | TDK yazım, ek-kök ve anlatım bozukluğu onarımı | **654** | +0 |
