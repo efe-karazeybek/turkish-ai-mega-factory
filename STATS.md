@@ -1,8 +1,8 @@
 # 🇹🇷 Türkçe Yapay Zeka Mega Eğitim Fabrikası - Canlı İstatistikler
 
-- **Son Güncelleme (UTC):** `2026-12-16 10:03:59`
+- **Son Güncelleme (UTC):** `2026-12-16 10:52:16`
 - **Toplam Doğrulanmış Benzersiz Kayıt:** `13,154`
-- **Son Döngüde Eklenen:** `+11`
+- **Son Döngüde Eklenen:** `+0`
 
 ## Uzmanlık Modülü Dağılımı
 | Modül | Açıklama | Toplam Kayıt | Son Döngü |
@@ -10,8 +10,8 @@
 | `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **2,016** | +0 |
 | `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **1,681** | +0 |
 | `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **1,572** | +0 |
-| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,411** | +8 |
-| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,351** | +3 |
+| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,411** | +0 |
+| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,351** | +0 |
 | `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **1,346** | +0 |
 | `verified_python` | Canlı unit-test onaylı Python algoritmaları | **1,277** | +0 |
 | `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **999** | +0 |
