@@ -1,14 +1,14 @@
 # 🇹🇷 Türkçe Yapay Zeka Mega Eğitim Fabrikası - Canlı İstatistikler
 
-- **Son Güncelleme (UTC):** `2026-12-17 14:31:25`
+- **Son Güncelleme (UTC):** `2026-12-17 15:20:11`
 - **Toplam Doğrulanmış Benzersiz Kayıt:** `14,569`
-- **Son Döngüde Eklenen:** `+8`
+- **Son Döngüde Eklenen:** `+0`
 
 ## Uzmanlık Modülü Dağılımı
 | Modül | Açıklama | Toplam Kayıt | Son Döngü |
 | :--- | :--- | :---: | :---: |
 | `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **2,269** | +0 |
-| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **1,880** | +8 |
+| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **1,880** | +0 |
 | `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **1,682** | +0 |
 | `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,571** | +0 |
 | `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **1,481** | +0 |
