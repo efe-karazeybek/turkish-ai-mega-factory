@@ -1,19 +1,19 @@
 # 🇹🇷 Türkçe Yapay Zeka Mega Eğitim Fabrikası - Canlı İstatistikler
 
-- **Son Güncelleme (UTC):** `2026-12-17 19:43:04`
-- **Toplam Doğrulanmış Benzersiz Kayıt:** `14,779`
-- **Son Döngüde Eklenen:** `+58`
+- **Son Güncelleme (UTC):** `2026-12-17 20:17:18`
+- **Toplam Doğrulanmış Benzersiz Kayıt:** `14,816`
+- **Son Döngüde Eklenen:** `+37`
 
 ## Uzmanlık Modülü Dağılımı
 | Modül | Açıklama | Toplam Kayıt | Son Döngü |
 | :--- | :--- | :---: | :---: |
-| `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **2,305** | +12 |
-| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **1,902** | +4 |
+| `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **2,305** | +0 |
+| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **1,909** | +7 |
 | `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **1,700** | +0 |
-| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,586** | +8 |
-| `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **1,505** | +10 |
-| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,490** | +4 |
-| `verified_python` | Canlı unit-test onaylı Python algoritmaları | **1,474** | +8 |
-| `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **1,115** | +6 |
-| `deyim_ve_uslup` | Türkçe deyim, bağlam ve üslup dönüşümleri | **903** | +3 |
-| `turkish_grammar_morph` | TDK yazım, ek-kök ve anlatım bozukluğu onarımı | **799** | +3 |
+| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,593** | +7 |
+| `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **1,514** | +9 |
+| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,490** | +0 |
+| `verified_python` | Canlı unit-test onaylı Python algoritmaları | **1,482** | +8 |
+| `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **1,121** | +6 |
+| `deyim_ve_uslup` | Türkçe deyim, bağlam ve üslup dönüşümleri | **903** | +0 |
+| `turkish_grammar_morph` | TDK yazım, ek-kök ve anlatım bozukluğu onarımı | **799** | +0 |
