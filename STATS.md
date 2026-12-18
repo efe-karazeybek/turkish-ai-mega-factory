@@ -1,8 +1,8 @@
 # 🇹🇷 Türkçe Yapay Zeka Mega Eğitim Fabrikası - Canlı İstatistikler
 
-- **Son Güncelleme (UTC):** `2026-12-18 15:14:24`
-- **Toplam Doğrulanmış Benzersiz Kayıt:** `16,086`
-- **Son Döngüde Eklenen:** `+1`
+- **Son Güncelleme (UTC):** `2026-12-18 15:49:38`
+- **Toplam Doğrulanmış Benzersiz Kayıt:** `16,098`
+- **Son Döngüde Eklenen:** `+12`
 
 ## Uzmanlık Modülü Dağılımı
 | Modül | Açıklama | Toplam Kayıt | Son Döngü |
@@ -10,9 +10,9 @@
 | `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **2,483** | +0 |
 | `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **2,051** | +0 |
 | `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **1,905** | +0 |
-| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,738** | +0 |
+| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **1,745** | +7 |
 | `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **1,654** | +0 |
-| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,627** | +1 |
+| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **1,632** | +5 |
 | `verified_python` | Canlı unit-test onaylı Python algoritmaları | **1,610** | +0 |
 | `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **1,220** | +0 |
 | `deyim_ve_uslup` | Türkçe deyim, bağlam ve üslup dönüşümleri | **950** | +0 |
