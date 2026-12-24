@@ -1,20 +1,20 @@
 # 🇹🇷 Türkçe Yapay Zeka Mega Eğitim Fabrikası - Canlı İstatistikler
 
-- **Son Güncelleme (UTC):** `2026-12-24 23:23:22`
-- **Toplam Doğrulanmış Benzersiz Kayıt:** `26,270`
-- **Son Döngüde Eklenen:** `+69`
+- **Son Güncelleme (UTC):** `2026-12-24 23:57:10`
+- **Toplam Doğrulanmış Benzersiz Kayıt:** `26,328`
+- **Son Döngüde Eklenen:** `+58`
 
 ## Uzmanlık Modülü Dağılımı
 | Modül | Açıklama | Toplam Kayıt | Son Döngü |
 | :--- | :--- | :---: | :---: |
-| `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **4,285** | +12 |
-| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **3,303** | +7 |
-| `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **3,093** | +8 |
-| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **2,843** | +6 |
-| `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **2,711** | +6 |
-| `verified_python` | Canlı unit-test onaylı Python algoritmaları | **2,681** | +7 |
-| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **2,503** | +9 |
-| `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **1,959** | +5 |
-| `deyim_ve_uslup` | Türkçe deyim, bağlam ve üslup dönüşümleri | **1,549** | +3 |
-| `turkish_grammar_morph` | TDK yazım, ek-kök ve anlatım bozukluğu onarımı | **1,339** | +6 |
+| `ocr_denoising` | Bozuk Türkçe & OCR metin onarımı | **4,297** | +12 |
+| `idiomatic_tr_translation` | İleri düzey kültürel, deyimsel ve teknik çeviri | **3,310** | +7 |
+| `reasoning_cot` | Adım adım düşünme zinciri (Chain-of-Thought) | **3,101** | +8 |
+| `agent_tool_use` | Çok adımlı API / otonom ajan araç çağrıları | **2,850** | +7 |
+| `rag_grounded_qa` | Bağlama dayalı belge okuma ve RAG sentezi | **2,718** | +7 |
+| `verified_python` | Canlı unit-test onaylı Python algoritmaları | **2,685** | +4 |
+| `hallucination_dpo` | Halüsinasyon engelleme (RLHF / DPO tercih çiftleri) | **2,506** | +3 |
+| `verified_sql` | Canlı SQLite çalıştırma onaylı Text-to-SQL sorguları | **1,962** | +3 |
+| `deyim_ve_uslup` | Türkçe deyim, bağlam ve üslup dönüşümleri | **1,552** | +3 |
+| `turkish_grammar_morph` | TDK yazım, ek-kök ve anlatım bozukluğu onarımı | **1,343** | +4 |
 | `turkish_ve_uslup` | Türkçe AI uzmanlık veri seti | **4** | +0 |
